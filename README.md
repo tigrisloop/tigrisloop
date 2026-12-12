@@ -1,6 +1,6 @@
 # Hi, I'm Abbas
 
-I'm an IT engineer who builds software for day-to-day operations: Android apps for retail and repair shops, desktop tools for Windows, and workflow automation.
+IT Engineer building Windows tools and workflow automation. Made Dockhaven, a frosted-glass dock for Windows 11/10.
 
 ## Featured project
 
@@ -20,4 +20,4 @@ A frosted-glass dock, widget bar and Start launcher for Windows 11. Free, open s
 - Accessibility review for keyboard and screen readers ([#12](https://github.com/tigrisloop/dockhaven/issues/12))
 
 ## What I work with
-C# · .NET · WPF · XAML · Android · workflow automation
+Python · Java · Databases · C# · .NET · WPF · XAML · Android · workflow automation
